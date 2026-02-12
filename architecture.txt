@@ -1,0 +1,19 @@
+/exacom
+│
+├── index.php
+├── presentation.php
+├── galerie.php
+├── contact.php
+│
+├── /require
+│   ├── header.php
+│   └── footer.php
+│
+├── /styles
+│   ├── styles.css
+│   └── bootstrap.css
+│
+├── /js
+│   └── bootstrap.bundle.js
+│
+└── /img
